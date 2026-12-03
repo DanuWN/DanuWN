@@ -1,6 +1,6 @@
 <h2>Halo, saya Danu 👋</h2>
 
-Full-stack developer dari Banjarbaru, Kalimantan Selatan, yang membangun website, aplikasi mobile, dan AI agent lewat **CodeWin**. Saat ini juga siswa RPL di SMKN 3 Banjarbaru.
+Full-stack developer dari Banjarbaru, Kalimantan Selatan, yang membangun website, aplikasi mobile, dan AI agent lewat **CodeWin**.
 
 Saya terbiasa mengerjakan proyek dari awal sampai online: backend Laravel, aplikasi Flutter, frontend React, sampai deploy dan perawatan server sendiri. Sudah 20+ proyek yang aktif online.
 
